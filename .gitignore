@@ -1,0 +1,17 @@
+/.dev/
+/components/
+/data/
+/cache/
+/下载/
+/build/
+/dist/
+__pycache__/
+*.py[cod]
+*.exe
+*.zip
+*.spec
+*.session
+*.log
+.env
+.env.*
+cookies*.txt

@@ -1,0 +1,5 @@
+PySide6==6.10.3
+yt-dlp==2026.12.12
+requests==2.34.2
+segno==1.6.6
+pyinstaller==6.22.3
